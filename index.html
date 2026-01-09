@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /*por defecto, inicialmente móviles*/
+        body {
+            background-color: white;
+            font-size: 14px;
+        }
+        /*para laptops y portátiles*/
+        @media screen and (min-width: 768px){
+            body {
+                background-color: lightblue;
+                font-size: 20px;
+                font-family: Arial, Helvetica, sans-serif;
+            }
+            
+        }
+
+        /*para laptops y portátiles*/
+        @media screen and (min-width: 1000px){
+            body {
+                background-color: lightgreen;
+                font-size: 25px;
+                font-family: 'Courier New', Courier, monospace;
+            }
+            
+        }
+    </style>
+</head>
+<body>
+    <p>Esto es una prueba de media queries</p>
+    <a href="index2.html">Index2</a>
+</body>
+</html>
